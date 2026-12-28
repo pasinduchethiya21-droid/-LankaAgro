@@ -235,7 +235,7 @@ function App() {
   }
   return (
     <>
-      <Top {...{ tab, t, lang, setLang, languages, keys, load, busy }} />
+      <Top {...{ data, tab, t, lang, setLang, languages, keys, load, busy }} />
       {tab === "general" && <CropGallery lang={lang} t={t} />}
       <main>
         <div className="heading">

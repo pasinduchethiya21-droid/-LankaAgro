@@ -24,12 +24,16 @@ function Clock({ lang }) {
     </div>
   );
 }
-export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
+export function Top({ data, tab, t, lang, setLang, languages, keys, load, busy }) {
   const [open, setOpen] = useState(false);
   const toggle = React.useRef(null);
   const container = React.useRef(null);
   useEffect(() => {
     if (!open) return;
+    const panel=container.current;
+    const others=[...panel.parentElement.children].filter(el=>el!==panel && !el.classList.contains("veil") && !el.inert);
+    others.forEach(el=>el.inert=true);
+    toggle.current.focus();
     const close = () => setOpen(false);
     const outside = (e) => {
       if (!container.current?.contains(e.target)) close();
@@ -46,6 +50,7 @@ export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
     document.addEventListener("keydown", escape);
     window.addEventListener("hashchange", close);
     return () => {
+      others.forEach(el=>el.inert=false);
       wide.removeEventListener("change", close);
       document.removeEventListener("pointerdown", outside);
       document.removeEventListener("keydown", escape);
@@ -65,9 +70,13 @@ export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
   ];
   return (
     <>
+      {open && <div className="veil" aria-hidden="true" onClick={()=>setOpen(false)}/>}
       <div
         ref={container}
-        className={open ? "siteTop expanded" : "siteTop"}
+        className={"siteTop" + (open ? " expanded" : "") + (tab==="general"?" harvestNav":"")}
+        role={open?"dialog":undefined}
+        aria-modal={open||undefined}
+        aria-label={open?"Main navigation":undefined}
         onClick={(e) => {
           if (e.target.closest("a")) setOpen(false);
         }}
@@ -157,7 +166,7 @@ export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
           </a>
         </div>
       </div>
-      {tab === "general" && <Welcome lang={lang} />}
+      {tab === "general" && <Welcome lang={lang} data={data} t={t} />}
       <div className="strip">
         <b>Data centre</b>
         <span role="status">
