@@ -1,5 +1,6 @@
 /** @jsx h */
 /** @jsxFrag React.Fragment */
+import Welcome from "./Welcome";
 import { h, languageNames } from "./locale";
 import Feature from "./Feature";
 import React, { useState, useEffect } from "react";
@@ -74,7 +75,7 @@ export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
         <header>
           <div>
             <a className="brand" href="#general">
-              <span>🌱</span>
+              <span><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 22h16M12 22Q12 14 8 12M12 19Q11 10 16 7M11 14Q3 15 2 8Q10 6 11 14M14 10Q13 2 21 2Q22 10 14 10Z"/></svg></span>
               <div>
                 LankaAgro<small>Agricultural information</small>
               </div>
@@ -156,6 +157,7 @@ export function Top({ tab, t, lang, setLang, languages, keys, load, busy }) {
           </a>
         </div>
       </div>
+      {tab === "general" && <Welcome lang={lang} />}
       <div className="strip">
         <b>Data centre</b>
         <span role="status">
