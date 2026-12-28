@@ -67,3 +67,55 @@ html:not([lang=en]) .fieldIntro h1{letter-spacing:0;font-size:clamp(27px,3vw,45p
  .fieldGraph{padding:14px}
 }
 @media(prefers-reduced-motion:no-preference){.siteTop.expanded{animation:slideIn .22s ease-out}@keyframes slideIn{from{transform:translateX(100%)}}}
+
+/* Keep the landscape sized to the translated introduction, independent of the charts. */
+.fieldHero {
+  padding-top: 0;
+  isolation: isolate;
+  --shade: 5, 26, 19;
+}
+.ocean .fieldHero { --shade: 3, 27, 35 }
+.dark .fieldHero { --shade: 4, 16, 13 }
+.fieldIntro {
+  position: relative;
+  width: 100%;
+  padding: clamp(84px, 9vw, 160px) max(4%, calc((100% - 1320px)/2)) clamp(42px, 5vw, 86px);
+}
+.fieldIntro::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -145px;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, var(--ink), transparent 24%, transparent 62%, var(--ink) 100%),
+    linear-gradient(95deg, rgba(var(--shade),.87), rgba(var(--shade),.58) 34%, rgba(var(--shade),.22) 49%, rgba(var(--shade),.69) 64%, rgba(var(--shade),.72)),
+    url('/valley-wide.webp') 50% 53% / cover no-repeat;
+}
+.fieldIntro h1,.fieldIntro p,.fieldIntro .locator {text-shadow:0 2px 12px #00120899}
+.fieldIntro h1 span {color:var(--accent)}
+.fieldIntro p {color:#fafcf9}
+.fieldActions a:last-child {background:rgba(var(--shade),.65);border-color:#ffffff85}
+.fieldPanel {
+  margin-top:0;
+  background:color-mix(in srgb,var(--ink) 91%,white);
+  border:1px solid #ffffff1c;
+}
+@media(max-width:960px){
+  .fieldIntro {padding-block:clamp(100px,22vw,170px) 40px}
+  .fieldIntro::before {
+    bottom:-70px;
+    background:
+      linear-gradient(180deg,var(--ink),transparent 14%,rgba(var(--shade),.52) 36%,rgba(var(--shade),.84) 80%,var(--ink)),
+      linear-gradient(90deg,rgba(var(--shade),.64),transparent 96%),
+      url('/valley-wide.webp') 62% 45% / cover no-repeat;
+  }
+}
+@media(max-width:600px){
+  .fieldIntro::before {
+    background-image:
+      linear-gradient(180deg,var(--ink),transparent 14%,rgba(var(--shade),.56) 34%,rgba(var(--shade),.86) 81%,var(--ink)),
+      linear-gradient(90deg,rgba(var(--shade),.66),transparent 96%),
+      url('/valley-phone.webp');
+    background-position:center,center,55% 42%;
+  }
+}

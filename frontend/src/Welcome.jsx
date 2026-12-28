@@ -1,6 +1,5 @@
 import React from "react";
 import {languageNames,translate} from "./locale";
-import "./welcome.css";
 
 const labels=[
  ["Sri Lanka","Know your crops.","Plan your season.","Explore crop varieties, check planting seasons and compare harvests across Sri Lanka’s districts.","Explore crops","Varieties by crop type","Districts","Crops","Paddy fields","Crop varieties"],

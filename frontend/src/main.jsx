@@ -11,6 +11,7 @@ import { createRoot } from "react-dom/client";
 import Table from "./Table";
 import Cultivation from "./Cultivation";
 import "./style.css";
+import "./welcome.css";
 
 const keys = ["home", "cultivation", "varieties", "region", "seasons"];
 const languages = {
