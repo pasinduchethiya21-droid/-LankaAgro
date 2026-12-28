@@ -1,0 +1,10 @@
+{
+  "framework":"vite",
+  "buildCommand":"npm run build && cp backend/crops/23 frontend/dist/crop23.jpg",
+  "outputDirectory":"frontend/dist",
+  "functions":{"api/handler.js":{"includeFiles":"backend/**","maxDuration":30}},
+  "rewrites":[
+    {"source":"/api/crop-photo/23","destination":"/crop23.jpg"},
+    {"source":"/api/(.*)","destination":"/api/handler"}
+  ]
+}
