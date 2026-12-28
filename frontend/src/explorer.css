@@ -1,0 +1,150 @@
+.plants,
+.facts,
+.profile,
+.taxonomy {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 22px 0;
+}
+.plants a {
+  text-decoration: none;
+}
+.plants article {
+  height: 100%;
+  padding: 14px;
+  transition: transform 0.2s;
+}
+.plants article:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+.plants img {
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.plants h3 {
+  margin: 6px 0;
+}
+.profile,
+.taxonomy {
+  grid-template-columns: 1fr 1fr;
+}
+.profile {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+}
+.profile img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  max-height: 520px;
+  object-fit: cover;
+}
+.profile > div {
+  padding: clamp(18px, 4vw, 56px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.profile h2 {
+  font-size: clamp(30px, 4vw, 60px);
+  margin: 0;
+  line-height: 1.2;
+}
+.profile em {
+  font-size: 21px;
+}
+.taxonomy {
+  border-top: 1px solid #879f903b;
+  padding-top: 24px;
+}
+.taxonomy b,
+.facts b {
+  display: block;
+  margin-top: 8px;
+}
+.tag,
+.facts span {
+  display: inline-block;
+  background: var(--pale);
+  color: var(--green);
+  border-radius: 20px;
+  padding: 6px 14px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.facts span {
+  display: block;
+  width: fit-content;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+td .pic {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--green);
+  font-weight: 600;
+}
+.pic img {
+  width: 64px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+@media (max-width: 970px) {
+  .plants,
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .profile {
+    grid-template-columns: 1fr;
+  }
+  .profile img {
+    min-height: 0;
+    height: 230px;
+  }
+  .facts article {
+    padding: 12px;
+  }
+  .plants,
+  .facts {
+    gap: 8px;
+    overflow-wrap: anywhere;
+  }
+  .plants article {
+    padding: 8px;
+  }
+  .plants h3 {
+    font-size: 16px;
+  }
+  .plants em {
+    font-size: 13px;
+  }
+}
+.feature {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: linear-gradient(125deg, #d7ecda, #8dcba9);
+}
+.field .feature {
+  position: absolute;
+  inset: 0;
+}
+.dark .feature {
+  filter: brightness(0.82);
+}
+.dashboardPhoto .feature {
+  padding-left: 15%;
+}
+.dark .primary {
+  background: #15704c;
+}

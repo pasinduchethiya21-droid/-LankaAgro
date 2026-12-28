@@ -1,0 +1,654 @@
+{
+  "message" : null,
+  "resultStatus" : "SUCCESSFUL",
+  "httpStatus" : "OK",
+  "httpCode" : "200 OK",
+  "payloadDto" : [ {
+    "id" : 1,
+    "code" : "YALA-2024",
+    "year" : 2024,
+    "month" : 3,
+    "seasonName" : "Yala-2024",
+    "startDate" : "2024-03-31T00:00:00.000+00:00",
+    "endDate" : "2024-09-29T00:00:00.000+00:00"
+  }, {
+    "id" : 2,
+    "code" : "23-YALA",
+    "year" : 2023,
+    "month" : 3,
+    "seasonName" : "23Yala",
+    "startDate" : "2023-03-01T00:00:00.000+00:00",
+    "endDate" : "2023-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 3,
+    "code" : "23/24-MAHA",
+    "year" : 2023,
+    "month" : 9,
+    "seasonName" : "23/24 Maha",
+    "startDate" : "2023-09-01T00:00:00.000+00:00",
+    "endDate" : "2024-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 5,
+    "code" : "24/25-MAHA",
+    "year" : 2024,
+    "month" : 9,
+    "seasonName" : "24/25 Maha",
+    "startDate" : "2024-09-01T00:00:00.000+00:00",
+    "endDate" : "2025-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 6,
+    "code" : "25-YALA",
+    "year" : 2025,
+    "month" : 3,
+    "seasonName" : "25Yala",
+    "startDate" : "2025-03-01T00:00:00.000+00:00",
+    "endDate" : "2025-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 7,
+    "code" : "25/26-MAHA",
+    "year" : 2025,
+    "month" : 9,
+    "seasonName" : "25/26 Maha",
+    "startDate" : "2025-09-01T00:00:00.000+00:00",
+    "endDate" : "2026-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 8,
+    "code" : "26-YALA",
+    "year" : 2026,
+    "month" : 3,
+    "seasonName" : "26Yala",
+    "startDate" : "2026-03-01T00:00:00.000+00:00",
+    "endDate" : "2026-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 9,
+    "code" : "26/27-MAHA",
+    "year" : 2026,
+    "month" : 9,
+    "seasonName" : "26/27 Maha",
+    "startDate" : "2026-09-01T00:00:00.000+00:00",
+    "endDate" : "2027-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 10,
+    "code" : "27-YALA",
+    "year" : 2027,
+    "month" : 3,
+    "seasonName" : "27Yala",
+    "startDate" : "2027-03-01T00:00:00.000+00:00",
+    "endDate" : "2027-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 11,
+    "code" : "27/28-MAHA",
+    "year" : 2027,
+    "month" : 9,
+    "seasonName" : "27/28 Maha",
+    "startDate" : "2027-09-01T00:00:00.000+00:00",
+    "endDate" : "2028-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 12,
+    "code" : "28-YALA",
+    "year" : 2028,
+    "month" : 3,
+    "seasonName" : "28Yala",
+    "startDate" : "2028-03-01T00:00:00.000+00:00",
+    "endDate" : "2028-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 13,
+    "code" : "28/29-MAHA",
+    "year" : 2028,
+    "month" : 9,
+    "seasonName" : "28/29 Maha",
+    "startDate" : "2028-09-01T00:00:00.000+00:00",
+    "endDate" : "2029-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 14,
+    "code" : "29-YALA",
+    "year" : 2029,
+    "month" : 3,
+    "seasonName" : "29Yala",
+    "startDate" : "2029-03-01T00:00:00.000+00:00",
+    "endDate" : "2029-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 15,
+    "code" : "29/30-MAHA",
+    "year" : 2029,
+    "month" : 9,
+    "seasonName" : "29/30 Maha",
+    "startDate" : "2029-09-01T00:00:00.000+00:00",
+    "endDate" : "2030-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 16,
+    "code" : "30-YALA",
+    "year" : 2030,
+    "month" : 3,
+    "seasonName" : "30Yala",
+    "startDate" : "2030-03-01T00:00:00.000+00:00",
+    "endDate" : "2030-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 17,
+    "code" : "30/31-MAHA",
+    "year" : 2030,
+    "month" : 9,
+    "seasonName" : "30/31 Maha",
+    "startDate" : "2030-09-01T00:00:00.000+00:00",
+    "endDate" : "2031-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 18,
+    "code" : "31-YALA",
+    "year" : 2031,
+    "month" : 3,
+    "seasonName" : "31Yala",
+    "startDate" : "2031-03-01T00:00:00.000+00:00",
+    "endDate" : "2031-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 19,
+    "code" : "31/32-MAHA",
+    "year" : 2031,
+    "month" : 9,
+    "seasonName" : "31/32 Maha",
+    "startDate" : "2031-09-01T00:00:00.000+00:00",
+    "endDate" : "2032-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 20,
+    "code" : "32-YALA",
+    "year" : 2032,
+    "month" : 3,
+    "seasonName" : "32Yala",
+    "startDate" : "2032-03-01T00:00:00.000+00:00",
+    "endDate" : "2032-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 21,
+    "code" : "32/33-MAHA",
+    "year" : 2032,
+    "month" : 9,
+    "seasonName" : "32/33 Maha",
+    "startDate" : "2032-09-01T00:00:00.000+00:00",
+    "endDate" : "2033-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 22,
+    "code" : "33-YALA",
+    "year" : 2033,
+    "month" : 3,
+    "seasonName" : "33Yala",
+    "startDate" : "2033-03-01T00:00:00.000+00:00",
+    "endDate" : "2033-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 23,
+    "code" : "33/34-MAHA",
+    "year" : 2033,
+    "month" : 9,
+    "seasonName" : "33/34 Maha",
+    "startDate" : "2033-09-01T00:00:00.000+00:00",
+    "endDate" : "2034-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 24,
+    "code" : "34-YALA",
+    "year" : 2034,
+    "month" : 3,
+    "seasonName" : "34Yala",
+    "startDate" : "2034-03-01T00:00:00.000+00:00",
+    "endDate" : "2034-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 25,
+    "code" : "34/35-MAHA",
+    "year" : 2034,
+    "month" : 9,
+    "seasonName" : "34/35 Maha",
+    "startDate" : "2034-09-01T00:00:00.000+00:00",
+    "endDate" : "2035-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 26,
+    "code" : "35-YALA",
+    "year" : 2035,
+    "month" : 3,
+    "seasonName" : "35Yala",
+    "startDate" : "2035-03-01T00:00:00.000+00:00",
+    "endDate" : "2035-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 27,
+    "code" : "35/36-MAHA",
+    "year" : 2035,
+    "month" : 9,
+    "seasonName" : "35/36 Maha",
+    "startDate" : "2035-09-01T00:00:00.000+00:00",
+    "endDate" : "2036-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 28,
+    "code" : "36-YALA",
+    "year" : 2036,
+    "month" : 3,
+    "seasonName" : "36Yala",
+    "startDate" : "2036-03-01T00:00:00.000+00:00",
+    "endDate" : "2036-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 29,
+    "code" : "36/37-MAHA",
+    "year" : 2036,
+    "month" : 9,
+    "seasonName" : "36/37 Maha",
+    "startDate" : "2036-09-01T00:00:00.000+00:00",
+    "endDate" : "2037-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 30,
+    "code" : "37-YALA",
+    "year" : 2037,
+    "month" : 3,
+    "seasonName" : "37Yala",
+    "startDate" : "2037-03-01T00:00:00.000+00:00",
+    "endDate" : "2037-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 31,
+    "code" : "37/38-MAHA",
+    "year" : 2037,
+    "month" : 9,
+    "seasonName" : "37/38 Maha",
+    "startDate" : "2037-09-01T00:00:00.000+00:00",
+    "endDate" : "2038-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 32,
+    "code" : "38-YALA",
+    "year" : 2038,
+    "month" : 3,
+    "seasonName" : "38Yala",
+    "startDate" : "2038-03-01T00:00:00.000+00:00",
+    "endDate" : "2038-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 33,
+    "code" : "38/39-MAHA",
+    "year" : 2038,
+    "month" : 9,
+    "seasonName" : "38/39 Maha",
+    "startDate" : "2038-09-01T00:00:00.000+00:00",
+    "endDate" : "2039-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 34,
+    "code" : "39-YALA",
+    "year" : 2039,
+    "month" : 3,
+    "seasonName" : "39Yala",
+    "startDate" : "2039-03-01T00:00:00.000+00:00",
+    "endDate" : "2039-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 35,
+    "code" : "39/40-MAHA",
+    "year" : 2039,
+    "month" : 9,
+    "seasonName" : "39/40 Maha",
+    "startDate" : "2039-09-01T00:00:00.000+00:00",
+    "endDate" : "2040-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 36,
+    "code" : "40-YALA",
+    "year" : 2040,
+    "month" : 3,
+    "seasonName" : "40Yala",
+    "startDate" : "2040-03-01T00:00:00.000+00:00",
+    "endDate" : "2040-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 37,
+    "code" : "40/41-MAHA",
+    "year" : 2040,
+    "month" : 9,
+    "seasonName" : "40/41 Maha",
+    "startDate" : "2040-09-01T00:00:00.000+00:00",
+    "endDate" : "2041-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 38,
+    "code" : "41-YALA",
+    "year" : 2041,
+    "month" : 3,
+    "seasonName" : "41Yala",
+    "startDate" : "2041-03-01T00:00:00.000+00:00",
+    "endDate" : "2041-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 39,
+    "code" : "41/42-MAHA",
+    "year" : 2041,
+    "month" : 9,
+    "seasonName" : "41/42 Maha",
+    "startDate" : "2041-09-01T00:00:00.000+00:00",
+    "endDate" : "2042-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 40,
+    "code" : "42-YALA",
+    "year" : 2042,
+    "month" : 3,
+    "seasonName" : "42Yala",
+    "startDate" : "2042-03-01T00:00:00.000+00:00",
+    "endDate" : "2042-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 41,
+    "code" : "42/43-MAHA",
+    "year" : 2042,
+    "month" : 9,
+    "seasonName" : "42/43 Maha",
+    "startDate" : "2042-09-01T00:00:00.000+00:00",
+    "endDate" : "2043-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 42,
+    "code" : "43-YALA",
+    "year" : 2043,
+    "month" : 3,
+    "seasonName" : "43Yala",
+    "startDate" : "2043-03-01T00:00:00.000+00:00",
+    "endDate" : "2043-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 43,
+    "code" : "43/44-MAHA",
+    "year" : 2043,
+    "month" : 9,
+    "seasonName" : "43/44 Maha",
+    "startDate" : "2043-09-01T00:00:00.000+00:00",
+    "endDate" : "2044-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 44,
+    "code" : "44-YALA",
+    "year" : 2044,
+    "month" : 3,
+    "seasonName" : "44Yala",
+    "startDate" : "2044-03-01T00:00:00.000+00:00",
+    "endDate" : "2044-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 45,
+    "code" : "44/45-MAHA",
+    "year" : 2044,
+    "month" : 9,
+    "seasonName" : "44/45 Maha",
+    "startDate" : "2044-09-01T00:00:00.000+00:00",
+    "endDate" : "2045-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 46,
+    "code" : "45-YALA",
+    "year" : 2045,
+    "month" : 3,
+    "seasonName" : "45Yala",
+    "startDate" : "2045-03-01T00:00:00.000+00:00",
+    "endDate" : "2045-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 47,
+    "code" : "45/46-MAHA",
+    "year" : 2045,
+    "month" : 9,
+    "seasonName" : "45/46 Maha",
+    "startDate" : "2045-09-01T00:00:00.000+00:00",
+    "endDate" : "2046-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 48,
+    "code" : "46-YALA",
+    "year" : 2046,
+    "month" : 3,
+    "seasonName" : "46Yala",
+    "startDate" : "2046-03-01T00:00:00.000+00:00",
+    "endDate" : "2046-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 49,
+    "code" : "46/47-MAHA",
+    "year" : 2046,
+    "month" : 9,
+    "seasonName" : "46/47 Maha",
+    "startDate" : "2046-09-01T00:00:00.000+00:00",
+    "endDate" : "2047-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 50,
+    "code" : "47-YALA",
+    "year" : 2047,
+    "month" : 3,
+    "seasonName" : "47Yala",
+    "startDate" : "2047-03-01T00:00:00.000+00:00",
+    "endDate" : "2047-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 51,
+    "code" : "47/48-MAHA",
+    "year" : 2047,
+    "month" : 9,
+    "seasonName" : "47/48 Maha",
+    "startDate" : "2047-09-01T00:00:00.000+00:00",
+    "endDate" : "2048-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 52,
+    "code" : "48-YALA",
+    "year" : 2048,
+    "month" : 3,
+    "seasonName" : "48Yala",
+    "startDate" : "2048-03-01T00:00:00.000+00:00",
+    "endDate" : "2048-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 53,
+    "code" : "48/49-MAHA",
+    "year" : 2048,
+    "month" : 9,
+    "seasonName" : "48/49 Maha",
+    "startDate" : "2048-09-01T00:00:00.000+00:00",
+    "endDate" : "2049-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 54,
+    "code" : "49-YALA",
+    "year" : 2049,
+    "month" : 3,
+    "seasonName" : "49Yala",
+    "startDate" : "2049-03-01T00:00:00.000+00:00",
+    "endDate" : "2049-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 55,
+    "code" : "49/50-MAHA",
+    "year" : 2049,
+    "month" : 9,
+    "seasonName" : "49/50 Maha",
+    "startDate" : "2049-09-01T00:00:00.000+00:00",
+    "endDate" : "2050-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 56,
+    "code" : "10-YALA",
+    "year" : 2010,
+    "month" : 3,
+    "seasonName" : "10Yala",
+    "startDate" : "2010-03-01T00:00:00.000+00:00",
+    "endDate" : "2010-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 57,
+    "code" : "10/11-MAHA",
+    "year" : 2010,
+    "month" : 9,
+    "seasonName" : "10/11 Maha",
+    "startDate" : "2010-09-01T00:00:00.000+00:00",
+    "endDate" : "2011-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 58,
+    "code" : "11-YALA",
+    "year" : 2011,
+    "month" : 3,
+    "seasonName" : "11Yala",
+    "startDate" : "2011-03-01T00:00:00.000+00:00",
+    "endDate" : "2011-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 59,
+    "code" : "11/12-MAHA",
+    "year" : 2011,
+    "month" : 9,
+    "seasonName" : "11/12 Maha",
+    "startDate" : "2011-09-01T00:00:00.000+00:00",
+    "endDate" : "2012-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 60,
+    "code" : "12-YALA",
+    "year" : 2012,
+    "month" : 3,
+    "seasonName" : "12Yala",
+    "startDate" : "2012-03-01T00:00:00.000+00:00",
+    "endDate" : "2012-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 61,
+    "code" : "12/13-MAHA",
+    "year" : 2012,
+    "month" : 9,
+    "seasonName" : "12/13 Maha",
+    "startDate" : "2012-09-01T00:00:00.000+00:00",
+    "endDate" : "2013-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 62,
+    "code" : "13-YALA",
+    "year" : 2013,
+    "month" : 3,
+    "seasonName" : "13Yala",
+    "startDate" : "2013-03-01T00:00:00.000+00:00",
+    "endDate" : "2013-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 63,
+    "code" : "13/14-MAHA",
+    "year" : 2013,
+    "month" : 9,
+    "seasonName" : "13/14 Maha",
+    "startDate" : "2013-09-01T00:00:00.000+00:00",
+    "endDate" : "2014-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 64,
+    "code" : "14-YALA",
+    "year" : 2014,
+    "month" : 3,
+    "seasonName" : "14Yala",
+    "startDate" : "2014-03-01T00:00:00.000+00:00",
+    "endDate" : "2014-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 65,
+    "code" : "14/15-MAHA",
+    "year" : 2014,
+    "month" : 9,
+    "seasonName" : "14/15 Maha",
+    "startDate" : "2014-09-01T00:00:00.000+00:00",
+    "endDate" : "2015-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 66,
+    "code" : "15-YALA",
+    "year" : 2015,
+    "month" : 3,
+    "seasonName" : "15Yala",
+    "startDate" : "2015-03-01T00:00:00.000+00:00",
+    "endDate" : "2015-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 67,
+    "code" : "15/16-MAHA",
+    "year" : 2015,
+    "month" : 9,
+    "seasonName" : "15/16 Maha",
+    "startDate" : "2015-09-01T00:00:00.000+00:00",
+    "endDate" : "2016-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 68,
+    "code" : "16-YALA",
+    "year" : 2016,
+    "month" : 3,
+    "seasonName" : "16Yala",
+    "startDate" : "2016-03-01T00:00:00.000+00:00",
+    "endDate" : "2016-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 69,
+    "code" : "16/17-MAHA",
+    "year" : 2016,
+    "month" : 9,
+    "seasonName" : "16/17 Maha",
+    "startDate" : "2016-09-01T00:00:00.000+00:00",
+    "endDate" : "2017-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 70,
+    "code" : "17-YALA",
+    "year" : 2017,
+    "month" : 3,
+    "seasonName" : "17Yala",
+    "startDate" : "2017-03-01T00:00:00.000+00:00",
+    "endDate" : "2017-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 71,
+    "code" : "17/18-MAHA",
+    "year" : 2017,
+    "month" : 9,
+    "seasonName" : "17/18 Maha",
+    "startDate" : "2017-09-01T00:00:00.000+00:00",
+    "endDate" : "2018-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 72,
+    "code" : "18-YALA",
+    "year" : 2018,
+    "month" : 3,
+    "seasonName" : "18Yala",
+    "startDate" : "2018-03-01T00:00:00.000+00:00",
+    "endDate" : "2018-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 73,
+    "code" : "18/19-MAHA",
+    "year" : 2018,
+    "month" : 9,
+    "seasonName" : "18/19 Maha",
+    "startDate" : "2018-09-01T00:00:00.000+00:00",
+    "endDate" : "2019-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 74,
+    "code" : "19-YALA",
+    "year" : 2019,
+    "month" : 3,
+    "seasonName" : "19Yala",
+    "startDate" : "2019-03-01T00:00:00.000+00:00",
+    "endDate" : "2019-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 75,
+    "code" : "19/20-MAHA",
+    "year" : 2019,
+    "month" : 9,
+    "seasonName" : "19/20 Maha",
+    "startDate" : "2019-09-01T00:00:00.000+00:00",
+    "endDate" : "2020-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 76,
+    "code" : "20-YALA",
+    "year" : 2020,
+    "month" : 3,
+    "seasonName" : "20Yala",
+    "startDate" : "2020-03-01T00:00:00.000+00:00",
+    "endDate" : "2020-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 77,
+    "code" : "20/21-MAHA",
+    "year" : 2020,
+    "month" : 9,
+    "seasonName" : "20/21 Maha",
+    "startDate" : "2020-09-01T00:00:00.000+00:00",
+    "endDate" : "2021-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 78,
+    "code" : "21-YALA",
+    "year" : 2021,
+    "month" : 3,
+    "seasonName" : "21Yala",
+    "startDate" : "2021-03-01T00:00:00.000+00:00",
+    "endDate" : "2021-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 79,
+    "code" : "21/22-MAHA",
+    "year" : 2021,
+    "month" : 9,
+    "seasonName" : "21/22 Maha",
+    "startDate" : "2021-09-01T00:00:00.000+00:00",
+    "endDate" : "2022-03-31T00:00:00.000+00:00"
+  }, {
+    "id" : 80,
+    "code" : "22-YALA",
+    "year" : 2022,
+    "month" : 3,
+    "seasonName" : "22Yala",
+    "startDate" : "2022-03-01T00:00:00.000+00:00",
+    "endDate" : "2022-09-30T00:00:00.000+00:00"
+  }, {
+    "id" : 81,
+    "code" : "22/23-MAHA",
+    "year" : 2022,
+    "month" : 9,
+    "seasonName" : "22/23 Maha",
+    "startDate" : "2022-09-01T00:00:00.000+00:00",
+    "endDate" : "2023-03-31T00:00:00.000+00:00"
+  } ],
+  "totalPages" : 0,
+  "totalElements" : 0,
+  "last" : false,
+  "size" : 0,
+  "number" : 0,
+  "sort" : null,
+  "numberOfElements" : 0
+}

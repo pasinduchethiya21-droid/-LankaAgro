@@ -1,0 +1,243 @@
+{
+  "message" : null,
+  "resultStatus" : "SUCCESSFUL",
+  "httpStatus" : "OK",
+  "httpCode" : "200 OK",
+  "payloadDto" : [ {
+    "id" : 1,
+    "name" : "Colombo",
+    "code" : "1-1",
+    "provinceDTO" : {
+      "id" : 1,
+      "name" : "Western",
+      "code" : "1"
+    }
+  }, {
+    "id" : 2,
+    "name" : "Gampaha",
+    "code" : "1-2",
+    "provinceDTO" : {
+      "id" : 1,
+      "name" : "Western",
+      "code" : "1"
+    }
+  }, {
+    "id" : 3,
+    "name" : "Kalutara",
+    "code" : "1-3",
+    "provinceDTO" : {
+      "id" : 1,
+      "name" : "Western",
+      "code" : "1"
+    }
+  }, {
+    "id" : 4,
+    "name" : "Kandy",
+    "code" : "2-1",
+    "provinceDTO" : {
+      "id" : 2,
+      "name" : "Central",
+      "code" : "2"
+    }
+  }, {
+    "id" : 5,
+    "name" : "Matale",
+    "code" : "2-2",
+    "provinceDTO" : {
+      "id" : 2,
+      "name" : "Central",
+      "code" : "2"
+    }
+  }, {
+    "id" : 6,
+    "name" : "Nuwara Eliya",
+    "code" : "2-3",
+    "provinceDTO" : {
+      "id" : 2,
+      "name" : "Central",
+      "code" : "2"
+    }
+  }, {
+    "id" : 7,
+    "name" : "Galle",
+    "code" : "3-1",
+    "provinceDTO" : {
+      "id" : 3,
+      "name" : "Southern",
+      "code" : "3"
+    }
+  }, {
+    "id" : 8,
+    "name" : "Matara",
+    "code" : "3-2",
+    "provinceDTO" : {
+      "id" : 3,
+      "name" : "Southern",
+      "code" : "3"
+    }
+  }, {
+    "id" : 9,
+    "name" : "Hambantota",
+    "code" : "3-3",
+    "provinceDTO" : {
+      "id" : 3,
+      "name" : "Southern",
+      "code" : "3"
+    }
+  }, {
+    "id" : 10,
+    "name" : "Jaffna",
+    "code" : "4-1",
+    "provinceDTO" : {
+      "id" : 4,
+      "name" : "Northern",
+      "code" : "4"
+    }
+  }, {
+    "id" : 11,
+    "name" : "Mannar",
+    "code" : "4-2",
+    "provinceDTO" : {
+      "id" : 4,
+      "name" : "Northern",
+      "code" : "4"
+    }
+  }, {
+    "id" : 12,
+    "name" : "Vavuniya",
+    "code" : "4-3",
+    "provinceDTO" : {
+      "id" : 4,
+      "name" : "Northern",
+      "code" : "4"
+    }
+  }, {
+    "id" : 13,
+    "name" : "Mullaitivu",
+    "code" : "4-4",
+    "provinceDTO" : {
+      "id" : 4,
+      "name" : "Northern",
+      "code" : "4"
+    }
+  }, {
+    "id" : 14,
+    "name" : "Kilinochchi",
+    "code" : "4-5",
+    "provinceDTO" : {
+      "id" : 4,
+      "name" : "Northern",
+      "code" : "4"
+    }
+  }, {
+    "id" : 15,
+    "name" : "Batticaloa",
+    "code" : "5-1",
+    "provinceDTO" : {
+      "id" : 5,
+      "name" : "Eastern",
+      "code" : "5"
+    }
+  }, {
+    "id" : 16,
+    "name" : "Ampara",
+    "code" : "5-2",
+    "provinceDTO" : {
+      "id" : 5,
+      "name" : "Eastern",
+      "code" : "5"
+    }
+  }, {
+    "id" : 17,
+    "name" : "Trincomalee",
+    "code" : "5-3",
+    "provinceDTO" : {
+      "id" : 5,
+      "name" : "Eastern",
+      "code" : "5"
+    }
+  }, {
+    "id" : 18,
+    "name" : "Kurunegala",
+    "code" : "6-1",
+    "provinceDTO" : {
+      "id" : 6,
+      "name" : " North-Western",
+      "code" : "6"
+    }
+  }, {
+    "id" : 19,
+    "name" : "Puttalam",
+    "code" : "6-2",
+    "provinceDTO" : {
+      "id" : 6,
+      "name" : " North-Western",
+      "code" : "6"
+    }
+  }, {
+    "id" : 20,
+    "name" : "Anuradhapura",
+    "code" : "7-1",
+    "provinceDTO" : {
+      "id" : 7,
+      "name" : "North-Central",
+      "code" : "7"
+    }
+  }, {
+    "id" : 21,
+    "name" : "Polonnaruwa",
+    "code" : "7-2",
+    "provinceDTO" : {
+      "id" : 7,
+      "name" : "North-Central",
+      "code" : "7"
+    }
+  }, {
+    "id" : 22,
+    "name" : "Badulla",
+    "code" : "8-1",
+    "provinceDTO" : {
+      "id" : 8,
+      "name" : "Uva",
+      "code" : "8"
+    }
+  }, {
+    "id" : 23,
+    "name" : "Moneragala",
+    "code" : "8-2",
+    "provinceDTO" : {
+      "id" : 8,
+      "name" : "Uva",
+      "code" : "8"
+    }
+  }, {
+    "id" : 24,
+    "name" : "Ratnapura",
+    "code" : "9-1",
+    "provinceDTO" : {
+      "id" : 9,
+      "name" : "Sabaragamuwa",
+      "code" : "9"
+    }
+  }, {
+    "id" : 25,
+    "name" : "Kegalle",
+    "code" : "9-2",
+    "provinceDTO" : {
+      "id" : 9,
+      "name" : "Sabaragamuwa",
+      "code" : "9"
+    }
+  } ],
+  "totalPages" : 1,
+  "totalElements" : 25,
+  "last" : true,
+  "size" : 100,
+  "number" : 0,
+  "sort" : {
+    "empty" : false,
+    "sorted" : true,
+    "unsorted" : false
+  },
+  "numberOfElements" : 25
+}

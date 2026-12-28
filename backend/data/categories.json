@@ -1,0 +1,42 @@
+{
+  "message" : null,
+  "resultStatus" : "SUCCESSFUL",
+  "httpStatus" : "OK",
+  "httpCode" : "200 OK",
+  "payloadDto" : [ {
+    "id" : 1,
+    "categoryId" : "01",
+    "description" : "Paddy"
+  }, {
+    "id" : 2,
+    "categoryId" : "02",
+    "description" : "Field Crops"
+  }, {
+    "id" : 3,
+    "categoryId" : "03",
+    "description" : "Vegetables"
+  }, {
+    "id" : 4,
+    "categoryId" : "04",
+    "description" : "Root & Tuber Crops"
+  }, {
+    "id" : 5,
+    "categoryId" : "05",
+    "description" : "Leafy Vegetables"
+  }, {
+    "id" : 6,
+    "categoryId" : "06",
+    "description" : "Fruits"
+  } ],
+  "totalPages" : 1,
+  "totalElements" : 6,
+  "last" : true,
+  "size" : 10,
+  "number" : 0,
+  "sort" : {
+    "empty" : false,
+    "sorted" : true,
+    "unsorted" : false
+  },
+  "numberOfElements" : 6
+}

@@ -1,0 +1,4358 @@
+{
+  "message" : null,
+  "resultStatus" : "SUCCESSFUL",
+  "httpStatus" : "OK",
+  "httpCode" : "200 OK",
+  "payloadDto" : [ {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 360",
+    "description" : "3 1/2 month white short oblong"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 311",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 306",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 309",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 405",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 253",
+    "description" : "2 1/2 month white long slender"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 303",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 353",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 362",
+    "description" : "3 1/2 month red long medium"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 401",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 402",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 301",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 34-6",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 350",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 406",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 455",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 750",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 351",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 361",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 364",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 372",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 400",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Kaluheenati",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Kuruluthuda",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 408",
+    "description" : "4 month red nadu long medium"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Madathawalu",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Murungakayan",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Pachchaperumal",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Pokkali",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Sudu heenati",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Gonabaru",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "H4",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Batapolaal",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Moddaikkaruppan",
+    "description" : "3.5 months white Intermediate Bold (Nadu) "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Attakkari",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Dickwee",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 312",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 313",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Hatheyal",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Hodarawalu",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Kahata wee",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 307",
+    "description" : "3 month white intermediate bold"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 354",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 250",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 251",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 300",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 304",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 305",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 310",
+    "description" : "3 month white intermediate bold"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 34-8",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 3-5",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 352",
+    "description" : "3 1/2 month intermediate bold"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 357",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 359",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 366",
+    "description" : "3 1/2 months white Intermediate Bold (Nadu) "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 369",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 379-2",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 380",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 400-1",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 403",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 407",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 454",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 90-2",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 94-1",
+    "description" : "3  1/2 month white long medium"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 94-2",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 267-3",
+    "description" : "3.5 months variety"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 302",
+    "description" : "3 months variety"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 363",
+    "description" : "3.5 months variety"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Mawee",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Mahamawee",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Una kola vee",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 374",
+    "description" : "3 1/2 months white Intermediate Bold (Nadu) "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 409",
+    "description" : "4 month white intermediate bold"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 314",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 377",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 381 IP",
+    "description" : "High yielding white Long medium (Nadu) variety"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 376",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 378",
+    "description" : "3 1/2 month white Intermediate bold"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Kahamala",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 272-6b",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 356",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 365",
+    "description" : "3 1/2 month red samba short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 368",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Red Keeri",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 252",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 308",
+    "description" : "3 month white short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "At 373",
+    "description" : "Short round - Aromatic "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 358",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 370",
+    "description" : "3.5 month white short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 38",
+    "description" : "5-6 months White short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 450",
+    "description" : "4.5 months White short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 745",
+    "description" : "5 months white short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bw 367",
+    "description" : "3 1/2 months white Short round (Samba) "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 355",
+    "description" : "3 1/2 month white samba short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Ld 371",
+    "description" : "3 1/2  month white samba short round"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Pokuru Samba",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Raththal",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Suduru samba",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Suwandal",
+    "description" : "3.5 months white Short round (Samba) "
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Kahawanu",
+    "description" : null
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 375",
+    "description" : "3 1/2 month white samba short round"
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Ravi",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Rawana",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Oshada",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI-55",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "CO 10",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Finger millet Other - Native",
+    "description" : null
+  }, {
+    "cropName" : "Finger millet",
+    "cropId" : "02/01/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Finger millet Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Ruwan",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bhadra",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Aruna",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Muthu",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Sampath",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pacific 984",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pacific 999",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Jambo",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Rambo",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Kafeer",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Jet 999",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hybrid - 1",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "SA 345",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "SA 336",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "SA 501",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "TF 222",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pacific 808",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "CP 808",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Agstar 999",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hybrid - 2",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hybrid - 3",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hybrid - 4",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hybrid - 5",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Maize Other - Native",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Maize Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pusa Red",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Rampoor Red",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Nasic Red",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "N-53",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Galewela Selection",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Dambulla Selection",
+    "description" : "Selection from mixed onion population at farmer's field in Dambulla"
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bombay red",
+    "description" : null
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MIBO-01",
+    "description" : "Selection from naturally out cross population"
+  }, {
+    "cropName" : "Big Onion",
+    "cropId" : "02/02/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Big onion Other",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Vethalan",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Vallari",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Jaffna local",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Thennanweli",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Thelulla Selection",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Sinnan",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bunch Red",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pachcha Muriyan",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MICIO-1",
+    "description" : null
+  }, {
+    "cropName" : "Cluster Onion",
+    "cropId" : "02/02/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Red Onion Other",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI 01",
+    "description" : "Plant height 65 - 75 cm,  9-13 cm"
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI 02",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "KA - 02",
+    "description" : "plant height 50- 60 cm,"
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Green",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Arunalu",
+    "description" : "plant height 50-60 cm"
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Hot",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Galkiriyagama Selection",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Varaniya Miris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "M I C H - 3",
+    "description" : "Pod length 8-10 cm, Pod color - Dark green, plant height 60-65 cm"
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Ruhunu  miris/ Wanni miris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MICH Hy - 1",
+    "description" : "Plant height - 60-65 cm,  Pod length 10-12 cm,  Yield - 35 - 40 t/ha"
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MIPC 1",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Desheeya Kochchi",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Delhi Hot",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Simee",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Henmiris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Wanni miris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Deunur",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Vijaya",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Pettimiris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI Waraniya 1",
+    "description" : " Pod length 15- 20 cm, Plant height - 60 -80 cm "
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Nai miris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MICH Hy - 2",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Batalu ang miris",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Chilli Other - Traditional Varieties",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Chilli Other - Local Hybrid",
+    "description" : null
+  }, {
+    "cropName" : "Chilli",
+    "cropId" : "02/02/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Chilli Other Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Black Gram",
+    "cropId" : "02/03/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI-1",
+    "description" : "Indeterminate growth"
+  }, {
+    "cropName" : "Black Gram",
+    "cropId" : "02/03/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Anuradha",
+    "description" : "Determinate and bush type"
+  }, {
+    "cropName" : "Black Gram",
+    "cropId" : "02/03/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MIBG -3",
+    "description" : "Determinate and bush type"
+  }, {
+    "cropName" : "Black Gram",
+    "cropId" : "02/03/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MIBG -4",
+    "description" : "Determinate and bush type. Resistant to yellow mosaic virus disease "
+  }, {
+    "cropName" : "Black Gram",
+    "cropId" : "02/03/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Black gram Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bombay",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI 35",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Waruni",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Dhawala",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MICP 1",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Wijaya",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKCP 1",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKCP 2",
+    "description" : null
+  }, {
+    "cropName" : "Cowpea",
+    "cropId" : "02/03/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Cowpea Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI - 5",
+    "description" : null
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Aari",
+    "description" : "Semi determinate growth. Small seed (50-55g/1000 seed weight)"
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI - 6",
+    "description" : "Seed size 60g/1000 seed"
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Australian",
+    "description" : null
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI - 7",
+    "description" : null
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MIMB 7",
+    "description" : "Seed size 60g/1000 seed"
+  }, {
+    "cropName" : "Green gram",
+    "cropId" : "02/03/003",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Green gram Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "PB 1",
+    "description" : "Determinate Growth, Pod Color - Immature Green, Seed Color - Cream"
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "PM 13",
+    "description" : null
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "PM 25",
+    "description" : null
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bosiyar",
+    "description" : null
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MISB 1",
+    "description" : null
+  }, {
+    "cropName" : "Soya Bean",
+    "cropId" : "02/03/004",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Soya bean Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Horse gram",
+    "cropId" : "02/03/005",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Horse gram",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Uma",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI 1",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "MI 3",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Mali",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Local cultivars",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKGE - 4",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKSE3",
+    "description" : null
+  }, {
+    "cropName" : "Gingerlly",
+    "cropId" : "02/04/001",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Gingerlly Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Walawa",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Tikiri",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Tissa",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Indi",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKG 1",
+    "description" : "Red testa variety"
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Red Spanish",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Anguna Jambo",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKG2",
+    "description" : "Jambo type (Lanka Jambo)"
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Mullai Muthu",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Bola",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "K3",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANGKN 4 ",
+    "description" : "Small seeded type"
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Ground nut Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Ground nut Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Ginger",
+    "cropId" : "02/05/01",
+    "cropType" : "Field Crops",
+    "cropVariety" : "China",
+    "description" : null
+  }, {
+    "cropName" : "Ginger",
+    "cropId" : "02/05/01",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Rangoon",
+    "description" : null
+  }, {
+    "cropName" : "Ginger",
+    "cropId" : "02/05/01",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Turmeric",
+    "cropId" : "02/05/02",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Turmeric",
+    "cropId" : "02/05/02",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Gunter",
+    "description" : null
+  }, {
+    "cropName" : "Turmeric",
+    "cropId" : "02/05/02",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Puna and",
+    "description" : null
+  }, {
+    "cropName" : "Turmeric",
+    "cropId" : "02/05/02",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Madurasi Majal.",
+    "description" : null
+  }, {
+    "cropName" : "Turmeric",
+    "cropId" : "02/05/02",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MC 43",
+    "description" : "Medium fruit size, light greenish white variety dentate external fruit skin"
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thinnaweli White",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Matale Green",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pali",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kalu Karawila",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Maya",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kali Maya",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Anuka",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kos karawila",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Neerogi",
+    "description" : "Hybrid"
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MG",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bitter gourd Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Bitter gourd",
+    "cropId" : "03/01/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bitter gourd Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Padagoda",
+    "description" : "Open pollinated variety"
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "SM 164",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thinnaweli Purple",
+    "description" : "Open pollinated variety, popular in the Northern region"
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Amanda F1",
+    "description" : "one of first two brinjal hybrids "
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Anjalee F1",
+    "description" : "one of first two brinjal hybrids "
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Raveena",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Lena Iri (F1) ",
+    "description" : "High yielding adaptable hybrid "
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Plastic",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Isabi",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ralkuli",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Palugamam",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Nillaveli",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lean Iri (local)",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Brinjal Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Brinjal Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bushita (local)",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sena",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bush Polon Mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "BS 1",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "T.V",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bushita Other -  Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "LY 58",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kalpitiya white",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Green",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa White",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "NATI 5",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sweet Melon",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Champion",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI White",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cucumber Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cucumber Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Drumstick",
+    "cropId" : "03/01/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Drumstick",
+    "description" : null
+  }, {
+    "cropName" : "Elabatu",
+    "cropId" : "03/01/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "GK Elabatu 1 (Manike)",
+    "description" : null
+  }, {
+    "cropName" : "Elabatu",
+    "cropId" : "03/01/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "GK Elabatu 2 (Tikira)",
+    "description" : null
+  }, {
+    "cropName" : "Elabatu",
+    "cropId" : "03/01/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Elabatu Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Elabatu",
+    "cropId" : "03/01/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Elabatu Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Kekiri",
+    "cropId" : "03/01/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kekiri local",
+    "description" : null
+  }, {
+    "cropName" : "Kekiri",
+    "cropId" : "03/01/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kekiri Hybrid",
+    "description" : null
+  }, {
+    "cropName" : "Kekiri",
+    "cropId" : "03/01/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kekiri exotic",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Hawari Mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Polon Mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Yard Long Bean",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa Hawari",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa A9 Mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Mas Mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pola",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thai",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Mahaweli mae",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pathma",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long Bean",
+    "cropId" : "03/01/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Long bean Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Long bean Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa Ari",
+    "description" : "Leaf; Shallowly lobed green, 30 days to 50% flowering, 45 days to harvest, 35 cm length light green pods, number of ridges 10.  "
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "LA 33",
+    "description" : "Leaf; Shallowly lobed medium green, Pod is long ovoid, length 40 cm, diameter 6 cm, Dark green, number of ridges 10, surface is dull wrinkled  "
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Naga",
+    "description" : null
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Mallika",
+    "description" : null
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Asiri",
+    "description" : "Leaf is moderately lobed medium green, 30 to 40 days for 50% flowering, 60 days to harvest, Fruit; Oblong, length 31 cm and diameter 7 cm, Green pods, Deeply ridged with 10 ridges, Surface is strongly wrinkled. "
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Luffa Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Luffa",
+    "cropId" : "03/01/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Luffa Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MI 5",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MI 7",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "TV 8",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "OKH 1",
+    "description" : "Hybrid"
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Palvedy",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Addala",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "M 1",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Haritha",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Okra- Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Okra Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Meemini",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Arjuna",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pumpkin-Local",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "ANK Ruhunu",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lara",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Suprima",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Butter nut",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Batana",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pathma",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pumpkin Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pumpkin Other Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MI-Short",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "TA - 2",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thinnaweli",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Mahaweli",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thirunelveli",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "MI Long",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Snake gourd Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Snake gourd",
+    "cropId" : "03/01/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Snake gourd Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Thibbatu",
+    "cropId" : "03/01/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thithbatu local",
+    "description" : null
+  }, {
+    "cropName" : "Thibbatu",
+    "cropId" : "03/01/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thithbatu exotic",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thumbakaravila local",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Vishma",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Chandu F",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thubika F",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Golika f",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Wisal F",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kesara F",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Prakum M",
+    "description" : null
+  }, {
+    "cropName" : "Thumbakaravila",
+    "cropId" : "03/01/014",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Wishma M",
+    "description" : null
+  }, {
+    "cropName" : "Wing bean",
+    "cropId" : "03/01/015",
+    "cropType" : "Vegetables",
+    "cropVariety" : "SLS - 44",
+    "description" : null
+  }, {
+    "cropName" : "Wing bean",
+    "cropId" : "03/01/015",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Krishna",
+    "description" : null
+  }, {
+    "cropName" : "Wing bean",
+    "cropId" : "03/01/015",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Winged bean Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Wing bean",
+    "cropId" : "03/01/015",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Wingged bean Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Ash Plantain",
+    "cropId" : "03/01/016",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ash Local",
+    "description" : null
+  }, {
+    "cropName" : "Ash Plantain",
+    "cropId" : "03/01/016",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pulathisi",
+    "description" : null
+  }, {
+    "cropName" : "Ash Plantain",
+    "cropId" : "03/01/016",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ash plantain Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Ash Pumpkin",
+    "cropId" : "03/01/017",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Mk Ash gourd 1",
+    "description" : null
+  }, {
+    "cropName" : "Ash Pumpkin",
+    "cropId" : "03/01/017",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Prasad",
+    "description" : null
+  }, {
+    "cropName" : "Ash Pumpkin",
+    "cropId" : "03/01/017",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ash Pumpkin Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Top Crop",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kentaki Wonder Green - KWG",
+    "description" : "DoA Released variety"
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Butter",
+    "description" : "Pod characteristics :Yellowish, elliptical, smooth surfaced, long pods (16 – 17 cm) with moderately fibrous flesh and slightly curved terminal end. Seeds in the pods are slightly protruded at the proper harvesting time."
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kappatipola Nil",
+    "description" : "Whitish purple colour flowers, Pod characteristics: Greenish, elliptical, smooth surfaced, long pods (18 – 20 cm) with slightly curved terminal end and moderately fibrous flesh. Seeds in the pods are slightly protruded at the proper harvesting time. "
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Contender",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cora Black",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kentaki Wonder Wax",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Balangoda Nill",
+    "description" : "Pod characteristics: Light greenish, round shaped, smooth surfaced, short pods (13 cm) with slightly curved terminal end and low in fiber. Seeds in the pods are slightly protruded at the proper harvesting time."
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cherokee Wax",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Wade",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sanjaya",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bandarawela Green",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Green",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Capri",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Siththi Murunga",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "SLS 40",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Malesian Setti",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa BIL",
+    "description" : "Greenish, round shaped, moderately smooth surfaced, long pods (18 – 19 cm) with slightly curved terminal end and low fibrous flesh. "
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pokuru setti",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Korapoll white",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ro -1",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Malayshiyan",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bush Bean",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kekulu Bonchi",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Bean - 03 (HORDI Pokuru)",
+    "description" : "Purple colouration on vine, purple colour flowers, round light green pods"
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa Green",
+    "description" : null
+  }, {
+    "cropName" : "Beans",
+    "cropId" : "03/02/001",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bean Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Crimson globe",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Red ace",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Detroit Dark Red (DDR)",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Red Diamond",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Crimson Globe",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Top Market",
+    "description" : null
+  }, {
+    "cropName" : "Beet Roots",
+    "cropId" : "03/02/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Beet root exotic other",
+    "description" : null
+  }, {
+    "cropName" : "Bellpepper",
+    "cropId" : "03/02/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Green Corenet",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Quick Starter",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "K.K Cross",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "K.Y Cross",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "A.S Cross",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Herculis",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Oksalas",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ampiyon",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Halwhite",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Super conet",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Shakthi",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Coba",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cabbage Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Cabbage",
+    "cropId" : "03/02/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cabbage Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Hungarian Yellow Wax (HYW)",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sivani",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Malu",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "PS",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ramya",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Muriya",
+    "description" : "Imported variety"
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "L.Y.W",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "PC 23",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bullnose",
+    "description" : "Farmer variety"
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Gannoruwa Prarthana",
+    "description" : "First hybrid released by department of Agriculture."
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Capsicum Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Capsicum Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "New Kuroda",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cape Market",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Top Weight",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Teracota",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Carrot",
+    "description" : null
+  }, {
+    "cropName" : "Carrot",
+    "cropId" : "03/02/006",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Carrot Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Cauliflower",
+    "cropId" : "03/02/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Cauliflower",
+    "description" : null
+  }, {
+    "cropName" : "Cauliflower",
+    "cropId" : "03/02/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Early phenomenal",
+    "description" : null
+  }, {
+    "cropName" : "Cauliflower",
+    "cropId" : "03/02/007",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Early Patna",
+    "description" : null
+  }, {
+    "cropName" : "Gherkin",
+    "cropId" : "03/02/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Dasher 11",
+    "description" : null
+  }, {
+    "cropName" : "Gherkin",
+    "cropId" : "03/02/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sweet Success",
+    "description" : null
+  }, {
+    "cropName" : "Gherkin",
+    "cropId" : "03/02/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Salad Bush",
+    "description" : null
+  }, {
+    "cropName" : "Gherkin",
+    "cropId" : "03/02/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Calypso",
+    "description" : null
+  }, {
+    "cropName" : "Gherkin",
+    "cropId" : "03/02/008",
+    "cropType" : "Vegetables",
+    "cropVariety" : "H-19 Little Leaf",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Knolkhol local",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Takashi",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ealy white veyana",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thohuku",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Knolkhol Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Knolkhol",
+    "cropId" : "03/02/009",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Knolkhol Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Leeks",
+    "cropId" : "03/02/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Large Long Summer (LLS)",
+    "description" : null
+  }, {
+    "cropName" : "Leeks",
+    "cropId" : "03/02/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Jumbo",
+    "description" : null
+  }, {
+    "cropName" : "Leeks",
+    "cropId" : "03/02/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Leeks Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Japanese Ball",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Beeralu Rabu",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Red Raddish",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bola Raddish",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Ball",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Raddish Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Raddish",
+    "cropId" : "03/02/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Raddish Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Padma",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Ravi",
+    "description" : "Can withstand higher temperatures compared to other varieties"
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Tharindu",
+    "description" : "Suitable for processed food production"
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Rashmi",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Maheshi - F1",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Bhathiya - F1",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Thilina",
+    "description" : "Thick pericarped variety"
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "KC 1",
+    "description" : "Recommended for cultivate in Northern and Eastern provinces"
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Marglobe",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Roma",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Palaly",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "T 146",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Markis",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Beyans (T 89)",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Vehara 2",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "KWR",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "T245",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HT 2123",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Cherry",
+    "description" : "Cherry type variety {Pear shaped fruits}"
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Lanka Sour (Goraka Thakkali)",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Rajitha",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Goraka Thakkali",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Platinum",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Pathima",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Glory",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Abiman",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Markis",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Tomato Local",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Tomato Hybrid 03",
+    "description" : "Heart shapes fruits with attractive red peel and flesh colour. Most suitable to cultivate in protected houses. "
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Tomato Other - Local",
+    "description" : null
+  }, {
+    "cropName" : "Tomato",
+    "cropId" : "03/02/012",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Tomato Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Hilstar",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Desiry Red",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Granola",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Arnova",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sasi",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Red Lasoda",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Rubolf",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Conect",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Elmundo",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Laperla",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Carlous",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Hermes",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Potato Other - Exotic",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Kalwhite",
+    "description" : null
+  }, {
+    "cropName" : "Potato",
+    "cropId" : "03/02/013",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Golden Star",
+    "description" : null
+  }, {
+    "cropName" : "Elephant Foot Yam",
+    "cropId" : "04/01/001",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Elephant Foot Yam/Kidaram",
+    "description" : null
+  }, {
+    "cropName" : "Innala",
+    "cropId" : "04/01/002",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Innala",
+    "cropId" : "04/01/002",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Binari",
+    "description" : null
+  }, {
+    "cropName" : "Kiriala",
+    "cropId" : "04/01/003",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Kiriala",
+    "cropId" : "04/01/003",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Isuru Kiriala",
+    "description" : "Released variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Shani ",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Suranimala",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Suwarna",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "HORDI Mu -01",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Kirikawadi",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Mu 51",
+    "description" : "Most popular cassava variety in Sri Lanka. Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "HORDI Red",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "CARI 555",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Wariayapola Red",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "CARI-9",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "CARI 273",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "CARI 426",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Wariyapola Sudu",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Shanthi",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Chithra",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Gannoruwa White",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Ama",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Dawala",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "HORDI Malee",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Sweet Potato",
+    "cropId" : "04/01/005",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Ranabima",
+    "description" : "Released sweet potato variety by Department of Agriculture"
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Hingurala ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Kakulu ala",
+    "description" : "Released dioscorea variety by DOA "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Irasawalli",
+    "description" : null
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Suta kukulala",
+    "description" : "Released dioscorea variety by Department of Agriculture"
+  }, {
+    "cropName" : "Raja ala",
+    "cropId" : "04/01/007",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Yams/Diascoria",
+    "description" : null
+  }, {
+    "cropName" : "Kohila",
+    "cropId" : "04/01/008",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Kohila",
+    "description" : null
+  }, {
+    "cropName" : "Thampala",
+    "cropId" : "05/01/001",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Thampala",
+    "cropId" : "05/01/001",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "HORDI Thampala",
+    "description" : null
+  }, {
+    "cropName" : "Kangkung",
+    "cropId" : "05/01/002",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Kangkung",
+    "description" : null
+  }, {
+    "cropName" : "Mukunuwenna",
+    "cropId" : "05/01/003",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Mukunuwenna",
+    "cropId" : "05/01/003",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Piliyandala M10",
+    "description" : null
+  }, {
+    "cropName" : "Other Leafy Vegetables",
+    "cropId" : "05/01/004",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Sarana",
+    "cropId" : "05/01/005",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Sarana",
+    "description" : null
+  }, {
+    "cropName" : "Spinach",
+    "cropId" : "05/01/006",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Giant Spinach",
+    "description" : "Large vine type with green leaves "
+  }, {
+    "cropName" : "Kohila",
+    "cropId" : "05/01/007",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Kohila",
+    "description" : null
+  }, {
+    "cropName" : "Gotukola",
+    "cropId" : "05/01/008",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Gotukola",
+    "cropId" : "05/01/008",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Meerihama G23",
+    "description" : null
+  }, {
+    "cropName" : "Kathuru Murunga",
+    "cropId" : "05/01/009",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Kathuru Murunga",
+    "cropId" : "05/01/009",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Haritha",
+    "description" : null
+  }, {
+    "cropName" : "Leafy Cabbage",
+    "cropId" : "05/01/010",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Leafy Cabbage",
+    "description" : null
+  }, {
+    "cropName" : "Annona/Anoda",
+    "cropId" : "06/01/001",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : "NA"
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Booth 07",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Cimendis",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Farte",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Grotfaris",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Hass",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Peradeniya Purple (Hybrid)",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Polok",
+    "description" : null
+  }, {
+    "cropName" : "Avocado",
+    "cropId" : "06/01/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Tower -02",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Aanamaalu",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Amban",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Ambul - Nadee",
+    "description" : "Recommended for  Dry, Intermediate and wet zone. "
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Ambul- Puli",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Bimkesel/Kappal",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Cavandish",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Irathai",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kandula",
+    "description" : "Recommended for  Dry, Intermediate and wet zone . "
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kathali",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kolikuttu - Agra",
+    "description" : "Recommended for  Dry and Intermediate zone . Average bunch weight around 15-20 kg."
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kolikuttu - Other",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rath Kesel - Gannoruwa Red Banana",
+    "description" : "Recommended for  wet zone area. "
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rath Kesel- Other",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rathambalaa",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Seeni Kesel - Gannowa Seeni",
+    "description" : null
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Seeni Kesel - Parakum",
+    "description" : "Recommended for  Dry, Intermediate and wet zone . Average bunch weight around 16-18 kg."
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Seeni Kesel - Gannoruwa Seeni",
+    "description" : "Recommended for  Dry, Intermediate and wet zone. Average bunch weight around 22kg."
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Suwandal - Millewa",
+    "description" : "Recommended for Low country  Wet Zone area"
+  }, {
+    "cropName" : "Dragon Fruit",
+    "cropId" : "06/01/004",
+    "cropType" : "Fruits",
+    "cropVariety" : "Dragon Fruit",
+    "description" : null
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Ambatenna",
+    "description" : null
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gannoruwa Sweet",
+    "description" : "Medium size fruit, semi-hard flesh"
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Gold",
+    "description" : "Large fruit size, semi-hard flesh"
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Jumbo",
+    "description" : "Large fruit size, semi-hard flesh"
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kasun",
+    "description" : "Attractive flesh color, hard flesh, medium sized fruits"
+  }, {
+    "cropName" : "Durian",
+    "cropId" : "06/01/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kasun",
+    "description" : "Attractive flesh color, hard flesh, medium sized fruits"
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Black Musket",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Cardinal",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "French M.I",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Israel blue",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Issabela",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Muscat M.I",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Semillon",
+    "description" : null
+  }, {
+    "cropName" : "Grapes",
+    "cropId" : "06/01/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Thomson Seedless",
+    "description" : null
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kanthi",
+    "description" : "1-1.5 m height tree"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Red",
+    "description" : "Medium height, Medium spreading type canopy"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Rosi",
+    "description" : "Medium height, Medium spreading type canopy"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Sweet",
+    "description" : "Low height tree, low spreading type"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana White",
+    "description" : "Medium height tree, spreading type"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Lanka giant",
+    "description" : "3.5-4 m height tree"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Pubudu",
+    "description" : "Medium height tree, spreading type"
+  }, {
+    "cropName" : "Guava",
+    "cropId" : "06/01/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Red giant",
+    "description" : "Medium height tree, spreading type"
+  }, {
+    "cropName" : "Jak Fruits",
+    "cropId" : "06/01/008",
+    "cropType" : "Fruits",
+    "cropVariety" : "Jak Fruits",
+    "description" : null
+  }, {
+    "cropName" : "Lemon",
+    "cropId" : "06/01/009",
+    "cropType" : "Fruits",
+    "cropVariety" : "Lemon",
+    "description" : null
+  }, {
+    "cropName" : "Lime",
+    "cropId" : "06/01/010",
+    "cropType" : "Fruits",
+    "cropVariety" : "Lime",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Ehimi 1",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Ehimi 2",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Ehimi 3",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Juicy",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Madhu",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Mandarin - Indu",
+    "description" : null
+  }, {
+    "cropName" : "Mandarin",
+    "cropId" : "06/01/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rahangala Strain",
+    "description" : null
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Dampara",
+    "description" : "Recommended for low country wet zone"
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gira amba",
+    "description" : "Recommended for  wet zone area. "
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Hiru",
+    "description" : "Recommended for Low country  Wet Zone area"
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Karthakolomban",
+    "description" : "Recommended for  Dry and  Intermediate ."
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Malwana",
+    "description" : "Recommended for  wet zone area."
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Tom EJC",
+    "description" : "Recommended for  Dry and  Intermediate ."
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Vellai Colomban",
+    "description" : "Recommended for  wet zone area. "
+  }, {
+    "cropName" : "Mango",
+    "cropId" : "06/01/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Villard",
+    "description" : "Recommended for  Dry zone"
+  }, {
+    "cropName" : "Mangosteen",
+    "cropId" : "06/01/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Mangosteen",
+    "description" : null
+  }, {
+    "cropName" : "Naran",
+    "cropId" : "06/01/014",
+    "cropType" : "Fruits",
+    "cropVariety" : "Konda Naran",
+    "description" : null
+  }, {
+    "cropName" : "Naran",
+    "cropId" : "06/01/014",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rahangala",
+    "description" : null
+  }, {
+    "cropName" : "Nelli",
+    "cropId" : "06/01/015",
+    "cropType" : "Fruits",
+    "cropVariety" : "Nelli",
+    "description" : null
+  }, {
+    "cropName" : "Orange",
+    "cropId" : "06/01/016",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Papaya Hybrid 1",
+    "description" : null
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other Hybrid",
+    "description" : null
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rathna",
+    "description" : null
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Red Lady",
+    "description" : null
+  }, {
+    "cropName" : "Passion Fruit",
+    "cropId" : "06/01/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Bandarawela dam",
+    "description" : "Purple color fruits, selection"
+  }, {
+    "cropName" : "Passion Fruit",
+    "cropId" : "06/01/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Gold",
+    "description" : "composite variety, propagated by seeeds"
+  }, {
+    "cropName" : "Passion Fruit",
+    "cropId" : "06/01/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rahangala Hybrid",
+    "description" : "Fruits are pale purple,recommened for up country,vegetatively propagated"
+  }, {
+    "cropName" : "Passion Fruit",
+    "cropId" : "06/01/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Red",
+    "description" : "pu"
+  }, {
+    "cropName" : "Passion Fruit",
+    "cropId" : "06/01/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Yellow",
+    "description" : null
+  }, {
+    "cropName" : "Pears",
+    "cropId" : "06/01/019",
+    "cropType" : "Fruits",
+    "cropVariety" : "Pears",
+    "description" : null
+  }, {
+    "cropName" : "Pineapple",
+    "cropId" : "06/01/020",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kew",
+    "description" : null
+  }, {
+    "cropName" : "Pineapple",
+    "cropId" : "06/01/020",
+    "cropType" : "Fruits",
+    "cropVariety" : "Maritious",
+    "description" : null
+  }, {
+    "cropName" : "Pineapple",
+    "cropId" : "06/01/020",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Daya",
+    "description" : null
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kalpitiya Hybrid",
+    "description" : null
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Nayana",
+    "description" : null
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Nimalee",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Java Labukabola",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Java Seedless",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Java Simadjan",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Java Sinjanjan",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Java Special",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Malaysian Red",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Malaysian Yellow",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Malwana Special",
+    "description" : null
+  }, {
+    "cropName" : "Rambutan",
+    "cropId" : "06/01/022",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : null
+  }, {
+    "cropName" : "Water Melon",
+    "cropId" : "06/01/023",
+    "cropType" : "Fruits",
+    "cropVariety" : "Paththakka/ Water Melon",
+    "description" : null
+  }, {
+    "cropName" : "Water Melon",
+    "cropId" : "06/01/023",
+    "cropType" : "Fruits",
+    "cropVariety" : "Sweet melon",
+    "description" : null
+  }, {
+    "cropName" : "Water Melon",
+    "cropId" : "06/01/023",
+    "cropType" : "Fruits",
+    "cropVariety" : "Thilini",
+    "description" : null
+  }, {
+    "cropName" : "Wood Apple",
+    "cropId" : "06/01/024",
+    "cropType" : "Fruits",
+    "cropVariety" : "ANK wood apple 01 (ACC53)",
+    "description" : null
+  }, {
+    "cropName" : "Wood Apple",
+    "cropId" : "06/01/024",
+    "cropType" : "Fruits",
+    "cropVariety" : "ANK wood apple 01 (ACC63)",
+    "description" : null
+  }, {
+    "cropName" : "Amla",
+    "cropId" : "06/02/001",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Beli",
+    "cropId" : "06/02/002",
+    "cropType" : "Fruits",
+    "cropVariety" : "Supun",
+    "description" : "Supun"
+  }, {
+    "cropName" : "Bignary (Karawala Kabilla)",
+    "cropId" : "06/02/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gannoruwa Red bunch",
+    "description" : "Grafted plants"
+  }, {
+    "cropName" : "Ceylon Olive",
+    "cropId" : "06/02/004",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana veralu 13",
+    "description" : null
+  }, {
+    "cropName" : "Ceylon Olive",
+    "cropId" : "06/02/004",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana veralu 5",
+    "description" : null
+  }, {
+    "cropName" : "Ceylon Olive",
+    "cropId" : "06/02/004",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana veralu 7",
+    "description" : null
+  }, {
+    "cropName" : "Ceylon Olive",
+    "cropId" : "06/02/004",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana veralu 9",
+    "description" : "Horana veralu 9"
+  }, {
+    "cropName" : "Himbutu",
+    "cropId" : "06/02/005",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : ""
+  }, {
+    "cropName" : "Jambola",
+    "cropId" : "06/02/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "HRPumello1",
+    "description" : null
+  }, {
+    "cropName" : "Jambola",
+    "cropId" : "06/02/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "HRPumello2",
+    "description" : null
+  }, {
+    "cropName" : "Jambola",
+    "cropId" : "06/02/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "P-4",
+    "description" : null
+  }, {
+    "cropName" : "Jambola",
+    "cropId" : "06/02/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Surath",
+    "description" : null
+  }, {
+    "cropName" : "Lansone (Gaduguda)",
+    "cropId" : "06/02/007",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Laulu",
+    "cropId" : "06/02/008",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Lovi",
+    "cropId" : "06/02/009",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Madan",
+    "cropId" : "06/02/010",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gannoruwa madan",
+    "description" : null
+  }, {
+    "cropName" : "Madan",
+    "cropId" : "06/02/010",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gannoruwa Eladan",
+    "description" : null
+  }, {
+    "cropName" : "Masan",
+    "cropId" : "06/02/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Mora",
+    "cropId" : "06/02/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Ata mora",
+    "description" : null
+  }, {
+    "cropName" : "Mora",
+    "cropId" : "06/02/012",
+    "cropType" : "Fruits",
+    "cropVariety" : "Nirodha",
+    "description" : "Gannoruwa Mas mora"
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Bell fruit",
+    "description" : null
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Malay apple",
+    "description" : null
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Red rose apple",
+    "description" : null
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rose apple",
+    "description" : null
+  }, {
+    "cropName" : "Sapida (Sapadilla)",
+    "cropId" : "06/02/014",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Sapota",
+    "cropId" : "06/02/015",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Star fruit",
+    "cropId" : "06/02/016",
+    "cropType" : "Fruits",
+    "cropVariety" : "B 10",
+    "description" : null
+  }, {
+    "cropName" : "Star fruit",
+    "cropId" : "06/02/016",
+    "cropType" : "Fruits",
+    "cropVariety" : "Fantan",
+    "description" : null
+  }, {
+    "cropName" : "Star fruit",
+    "cropId" : "06/02/016",
+    "cropType" : "Fruits",
+    "cropVariety" : "Honey Sweet",
+    "description" : ""
+  }, {
+    "cropName" : "Ugurassa",
+    "cropId" : "06/02/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Velvet Tamarind",
+    "cropId" : "06/02/018",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Yellow Sapota",
+    "cropId" : "06/02/019",
+    "cropType" : "Fruits",
+    "cropVariety" : "Local",
+    "description" : null
+  }, {
+    "cropName" : "Maize",
+    "cropId" : "02/01/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Sweet Corn",
+    "description" : "Sweet corn"
+  }, {
+    "cropName" : "Pineapple",
+    "cropId" : "06/01/020",
+    "cropType" : "Fruits",
+    "cropVariety" : "Mauritius",
+    "description" : "Average weight of fruit - 1.5-1.8kg ,  it has exceptional sweetness and suitability for fresh consumption. Its conical shape and golden yellow flesh make it visually appealing. The presence of spines on the leaves adds to its distinct character."
+  }, {
+    "cropName" : "Pineapple",
+    "cropId" : "06/01/020",
+    "cropType" : "Fruits",
+    "cropVariety" : "Kew",
+    "description" : "Average weight of fruit - 2.0-2.5kg , Brix is around 11. It is characterized by its cylindrical shape, pale yellow flesh, and minimal to no spines on the leaves. "
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "Tissa",
+    "description" : "None"
+  }, {
+    "cropName" : "Ground nut",
+    "cropId" : "02/04/002",
+    "cropType" : "Field Crops",
+    "cropVariety" : "ANKGN3",
+    "description" : "Jambo type"
+  }, {
+    "cropName" : "Cucumber",
+    "cropId" : "03/01/004",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI CU 4",
+    "description" : "Greenish white fruit"
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Raja Ala",
+    "description" : "Released dioscorea variety by Department of Agriculture"
+  }, {
+    "cropName" : "Brinjal",
+    "cropId" : "03/01/002",
+    "cropType" : "Vegetables",
+    "cropVariety" : "HORDI Brinjal Hybrid 4",
+    "description" : "High yielding hybrid, Dark purple fruit, Soft texture after cooking, Highly recommended for Northern and Eastern regions"
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Paduru polon",
+    "description" : "DoA Released variety"
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Sena",
+    "description" : "DoA Released variety"
+  }, {
+    "cropName" : "Manioc/ Cassava",
+    "cropId" : "04/01/004",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Ran Kawadi",
+    "description" : "Released cassava variety by Department of Agriculture"
+  }, {
+    "cropName" : "Yard Long bean (Bush Type)",
+    "cropId" : "03/01/003",
+    "cropType" : "Vegetables",
+    "cropVariety" : "BS 1",
+    "description" : "DoA Released variety"
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Jaffna Rasawalli ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Angili Ala ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Monaragala Raja Ala ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Dandila ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Kiri Kondol ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Kahata angala ",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "GK Okra Hy 1",
+    "description" : "Hybrid variety with field tolerance to YVMV"
+  }, {
+    "cropName" : "Dioscorea/ Wel ala",
+    "cropId" : "04/01/006",
+    "cropType" : "Root & Tuber Crops",
+    "cropVariety" : "Dandinu",
+    "description" : "Local accession cultivated by farmers "
+  }, {
+    "cropName" : "Spinach",
+    "cropId" : "05/01/006",
+    "cropType" : "Leafy Vegetables",
+    "cropVariety" : "Red  spinach ",
+    "description" : "Red pigmentation in stems and leaves "
+  }, {
+    "cropName" : "Okra",
+    "cropId" : "03/01/010",
+    "cropType" : "Vegetables",
+    "cropVariety" : "GK Okra Hy 2",
+    "description" : "Hybrid variety with field tolerance to YVMV"
+  }, {
+    "cropName" : "Wing bean",
+    "cropId" : "03/01/015",
+    "cropType" : "Vegetables",
+    "cropVariety" : "SLS 44",
+    "description" : "Green colour pods produced through out the year"
+  }, {
+    "cropName" : "Capsicum",
+    "cropId" : "03/02/005",
+    "cropType" : "Vegetables",
+    "cropVariety" : "CA 8",
+    "description" : "Capcicum"
+  }, {
+    "cropName" : "Paddy",
+    "cropId" : "01/01/001",
+    "cropType" : "Paddy",
+    "cropVariety" : "Bg 382 Fr",
+    "description" : "3 1/2 month white long medium"
+  }, {
+    "cropName" : "Papaw",
+    "cropId" : "06/01/017",
+    "cropType" : "Fruits",
+    "cropVariety" : "Horana Papaya Hybrid 01",
+    "description" : "Red color  flesh, fruit size 1-1.5 kg, Yield - 60-75 kg/tree/year, Brix (Sucrose %) - 13-14"
+  }, {
+    "cropName" : "Amla",
+    "cropId" : "06/02/001",
+    "cropType" : "Fruits",
+    "cropVariety" : "Gannoruwa Nelli",
+    "description" : "Gannoruwa Nelli"
+  }, {
+    "cropName" : "Banana",
+    "cropId" : "06/01/003",
+    "cropType" : "Fruits",
+    "cropVariety" : "Pulathisi",
+    "description" : "Recommended for  Dry, Intermediate and wet zone. "
+  }, {
+    "cropName" : "Jambola",
+    "cropId" : "06/02/006",
+    "cropType" : "Fruits",
+    "cropVariety" : "Seedless",
+    "description" : "Pink colour, Seedless"
+  }, {
+    "cropName" : "Masan",
+    "cropId" : "06/02/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Green Big",
+    "description" : "Gannoruwa Masan 1 Green big"
+  }, {
+    "cropName" : "Masan",
+    "cropId" : "06/02/011",
+    "cropType" : "Fruits",
+    "cropVariety" : "Aralaganwila",
+    "description" : "Gannoruwa Masan 2 Aralaganwila"
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Lindula Green",
+    "description" : "Lindula Green"
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Thai Red",
+    "description" : "Thai Red"
+  }, {
+    "cropName" : "Rose apple",
+    "cropId" : "06/02/013",
+    "cropType" : "Fruits",
+    "cropVariety" : "Rubi Giant",
+    "description" : "Rubi Giant"
+  }, {
+    "cropName" : "Water Melon",
+    "cropId" : "06/01/023",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : "Water Melon"
+  }, {
+    "cropName" : "Pumpkin",
+    "cropId" : "03/01/011",
+    "cropType" : "Vegetables",
+    "cropVariety" : "Raja",
+    "description" : "Pumpkin "
+  }, {
+    "cropName" : "Pomegranate",
+    "cropId" : "06/01/021",
+    "cropType" : "Fruits",
+    "cropVariety" : "Other",
+    "description" : "Pomegranate"
+  } ],
+  "totalPages" : 0,
+  "totalElements" : 0,
+  "last" : false,
+  "size" : 0,
+  "number" : 0,
+  "sort" : null,
+  "numberOfElements" : 0
+}
