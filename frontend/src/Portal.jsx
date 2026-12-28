@@ -181,6 +181,19 @@ export function Top({ data, tab, t, lang, setLang, languages, keys, load, busy }
     </>
   );
 }
+const servicePhotos = {
+  seasons: "/services/seasons.webp",
+  region: "/services/region.webp",
+  home: "/services/dashboard.webp",
+};
+
+function ServicePhoto({kind, data}) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return <Feature kind={kind} data={data} />;
+  return <img alt="" loading="lazy" decoding="async" src={servicePhotos[kind]}
+    onError={() => setFailed(true)} />;
+}
+
 export function General({ data, t, busy }) {
   const cards = [
     [
@@ -216,7 +229,7 @@ export function General({ data, t, busy }) {
           k === "region" ? null : data[k === "home" ? "categories" : k];
         return (
           <a key={k} href={"#" + k}>
-            <div className="field">
+            <div className="field" style={{aspectRatio:"2 / 1",width:"100%",height:"auto"}}>
               {k === "varieties" || k === "cultivation" ? (
                 <img
                   loading="lazy"
@@ -224,7 +237,7 @@ export function General({ data, t, busy }) {
                   src={"/api/photos/" + (k === "varieties" ? 25090 : 37272)}
                 />
               ) : (
-                <Feature kind={k} data={data} />
+                <ServicePhoto kind={k} data={data} />
               )}
             </div>
             <h2>{t[i]}</h2>
