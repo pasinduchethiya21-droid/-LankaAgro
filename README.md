@@ -1,11 +1,11 @@
-# LankaAgro
+# CeylonCrops
 
 A React + Node.js agricultural information website for Sri Lanka. One npm project runs both halves on one port.
 
 ## Run in VS Code
 
 1. Install Node.js 24 LTS with npm. Extract the ZIP first.
-2. Select File → Open Folder and choose LankaAgro, which contains package.json.
+2. Select File → Open Folder and choose CeylonCrops, which contains package.json.
 3. Open Terminal → New Terminal. In Windows use Command Prompt if PowerShell blocks npm scripts.
 4. Run `npm ci` once with internet access, then `npm run dev`.
 5. Open http://localhost:5000 and leave the terminal running. Ctrl+C stops it.

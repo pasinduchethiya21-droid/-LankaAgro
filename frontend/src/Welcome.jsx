@@ -15,7 +15,7 @@ export default function Welcome({lang,data,t}){
  const count=k=>data[k]?.rows?.length??(data[k]===null?"—":"…");
  return <section className="fieldHero">
    <div className="fieldIntro">
-    <div><div className="locator"><i/>{l[0]} &nbsp; / &nbsp; LankaAgro</div>
+    <div><div className="locator"><i/>{l[0]} &nbsp; / &nbsp; CeylonCrops</div>
     <h1>{l[1]}<br/><span>{l[2]}</span></h1></div>
     <div><p>{l[3]}</p><div className="fieldActions">
      <a href="#varieties"><b>↗</b>{l[4]}</a><a href="#region">{t[3]}　→</a>

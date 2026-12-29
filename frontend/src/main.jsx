@@ -1,5 +1,6 @@
 /** @jsx h */
 /** @jsxFrag React.Fragment */
+import Brand from "./Brand";
 import { h, translate, configure, languageNames } from "./locale";
 import Region from "./Region";
 import Explorer from "./Explorer";
@@ -83,7 +84,7 @@ function App() {
     document.documentElement.lang = ["en", "si", "ta"][
       languageNames.indexOf(lang)
     ];
-    document.title = "LankaAgro · " + translate("Agricultural information");
+    document.title = "CeylonCrops · " + translate("Agricultural information");
   }, [lang]);
   const [data, setData] = useState({});
   const [busy, setBusy] = useState(true);
@@ -278,9 +279,7 @@ function App() {
       <footer>
         <div className="bottom">
           <div>
-            <a className="brand" href="#home">
-              LankaAgro
-            </a>
+            <Brand href="#home" />
             <p>
               Agricultural information system
               <br />
@@ -315,7 +314,7 @@ function App() {
         <div className="credit">
           <span>Data source: Department of Agriculture, Sri Lanka</span>
           <span>
-            © {new Date().getFullYear()} LankaAgro · Independent project
+            © {new Date().getFullYear()} CeylonCrops · Independent project
           </span>
         </div>
       </footer>

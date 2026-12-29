@@ -46,7 +46,7 @@ export default function CropGallery({ lang, t }) {
   return (
     <section
       className={"gallery " + (play ? "running" : "")}
-      aria-label="LankaAgro"
+      aria-label="CeylonCrops"
       aria-roledescription="carousel"
       onKeyDown={(e) => {
         if (e.key === "ArrowRight") go(index + 1);
@@ -73,7 +73,7 @@ export default function CropGallery({ lang, t }) {
         />
       ))}
       <div className="caption" aria-live={play ? "off" : "polite"}>
-        <span>LankaAgro　/　0{index + 1} — 05</span>
+        <span>CeylonCrops　/　0{index + 1} — 05</span>
         <h2 key={index}>{words[index]}</h2>
         <a href={"#" + pages[index]}>{t[[2, 3, 4, 2, 1][index]]}　→</a>
       </div>

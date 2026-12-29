@@ -9,4 +9,4 @@ if (process.argv.includes("--dev")) {
   app.use(vite.middlewares);
 } else app.use(express.static("frontend/dist"));
 const port = Number(process.env.PORT || 5000);
-app.listen(port, () => console.log("LankaAgro at http://localhost:" + port));
+app.listen(port, () => console.log("CeylonCrops at http://localhost:" + port));

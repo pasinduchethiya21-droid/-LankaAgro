@@ -17,7 +17,7 @@ function download(rows, columns) {
   a.href = URL.createObjectURL(
     new Blob(["\ufeff", content], { type: "text/csv;charset=utf-8" }),
   );
-  a.download = "LankaAgro.csv";
+  a.download = "CeylonCrops.csv";
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }

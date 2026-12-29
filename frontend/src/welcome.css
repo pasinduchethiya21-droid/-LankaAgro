@@ -119,3 +119,22 @@ html:not([lang=en]) .fieldIntro h1{letter-spacing:0;font-size:clamp(27px,3vw,45p
     background-position:center,center,55% 42%;
   }
 }
+
+/* Keep the original header and footer colors behind the logo plate. */
+.ccBrand.brand {
+  display:block;
+  width:min(188px,55vw);
+  border-radius:12px;
+  padding:0 6px;
+  background:#fff;
+  flex:none;
+}
+.ccBrand img {display:none;width:100%;height:auto}
+body:not(.dark):not(.ocean) .ccLight,
+body.dark .ccDark,body.ocean .ccOcean {display:block}
+body.dark .ccBrand {background:#101412}
+body.ocean .ccBrand {background:#081d24}
+@media(max-width:960px){
+  .siteTop .ccBrand {width:min(166px,55vw)}
+  .siteTop.expanded .ccBrand {width:min(158px,52vw)}
+}
