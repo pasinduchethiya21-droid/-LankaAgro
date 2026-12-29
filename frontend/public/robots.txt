@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lanka-agro.vercel.app/sitemap.xml

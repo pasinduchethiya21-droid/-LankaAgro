@@ -84,7 +84,7 @@ function App() {
     document.documentElement.lang = ["en", "si", "ta"][
       languageNames.indexOf(lang)
     ];
-    document.title = "CeylonCrops · " + translate("Agricultural information");
+    document.title = lang === "English" ? "CeylonCrops | Sri Lanka Crop Varieties, Seasons and Regional Data" : "CeylonCrops · " + translate("Agricultural information");
   }, [lang]);
   const [data, setData] = useState({});
   const [busy, setBusy] = useState(true);
